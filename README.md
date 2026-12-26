@@ -13,7 +13,7 @@ The full report, covering theory, calculations, circuits, simulation and testing
 
 ## Repository layout
 ```
-ELC-Project/
+elcactivity-amplifier-inverter-tiet/
 ├── README.md
 ├── report/                      project report (.pdf)
 ├── single-phase-inverter/
