@@ -41,3 +41,10 @@ The inverter's gate PWM frequency was measured on the bench as 9.53 kHz (10 kHz 
 - MATLAB with Simulink (scripts run in R2026b), no extra toolboxes
 - Python 3 with `schemdraw`, `matplotlib`, `numpy` to regenerate schematics
 - Arduino IDE for the inverter sketch
+
+## License
+The code in this repository (MATLAB scripts, Arduino sketch and schematic-generation script) is released under the [MIT License](LICENSE). Copyright (c) 2025 Rachit Saini.
+
+The report, schematics and images are shared for academic reference. Please credit the author if you reuse them.
+
+This work was carried out as an ELC (Experiential Learning Centre) activity at the Department of Electrical and Instrumentation Engineering, Thapar Institute of Engineering & Technology, Patiala. Third-party datasheets are linked, not redistributed, and remain the property of their manufacturers.
