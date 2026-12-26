@@ -1,0 +1,7 @@
+ELC simulation results (MATLAB 26.2.0.3468271 (R2026b) Update 2)
+
+AMPLIFIER (VDC=50 V, fc=200 kHz, 1 kHz, 0.4 V peak input, R=4 ohm)
+  Speaker fundamental : 20.03 V peak
+  Output power (1 kHz): 50.1 W
+  Voltage gain        : 50.1 V/V (theory about 50)
+  Note: ideal switches, no dead time, no MOSFET resistance.

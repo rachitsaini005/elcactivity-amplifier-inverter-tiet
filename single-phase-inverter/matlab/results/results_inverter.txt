@@ -1,0 +1,7 @@
+ELC simulation results (MATLAB 26.2.0.3468271 (R2026b) Update 2)
+
+INVERTER (VDC=50 V, m=0.8, fc=10 kHz, R=10 ohm, L=20 mH)
+  Output fundamental : 20.00 V peak (theory 20.00)
+  Output total RMS   : 25.00 V
+  Load fundamental   : 1.693 A peak
+  Load current THD   : 1.08 %
